@@ -1,0 +1,69 @@
+@use '../helpers' as *;
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+  position: relative;
+
+  &__image-link {
+    display: inline-block;
+    aspect-ratio: 1;
+    overflow: clip;
+
+    @include hover {
+      img {
+        scale: 1.1;
+      }
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: scale var(--transition-duration-longer);
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__title {
+    margin-bottom: 0;
+
+    a {
+      text-decoration: none;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: .5rem;
+    flex-grow: 1;
+
+    & > * {
+      flex: 1 1 auto;
+    }
+  }
+
+  &__hit {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translateX(12px) translateY(-30%);
+    width: 60px;
+    height: 60px;
+    //noinspection CssUnknownTarget
+    background-image: url("../assets/images/hit.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    z-index: 1;
+  }
+}

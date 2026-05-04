@@ -1,0 +1,48 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.hero {
+  & &__slider-prev-button,
+  & &__slider-next-button {
+    @include media-breakpoint-down(lg) {
+      display: none;
+    }
+  }
+
+  &__slider {
+    & &-slide {
+      position: relative;
+      height: auto;
+    }
+  }
+
+  &__bottom-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+
+    @include media-breakpoint-down(lg) {
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      flex-grow: 1;
+      width: 100%;
+      max-width: 360px;
+      padding: .5rem 1rem;
+      color: var(--color-white);
+      text-align: center;
+      font-size: 20px;
+      text-decoration: none;
+      text-transform: uppercase;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+  }
+}

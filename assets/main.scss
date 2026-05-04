@@ -1,0 +1,36 @@
+@use "bootstrap/scss/bootstrap";
+@use "styles/variables";
+@use "styles/global";
+
+@use "bootstrap-icons/font/bootstrap-icons" with (
+  $bootstrap-icons-font-dir: "../assets/bootstrap-icons/font/fonts"
+);
+
+@use './styles/woocommerce';
+@use './styles/blocks/btn';
+@use './styles/blocks/theme-phones';
+@use './styles/blocks/section';
+@use './styles/blocks/tabs';
+@use './styles/blocks/faq-accordion';
+
+@use './styles/blocks/header';
+@use './styles/blocks/navigation';
+
+@use "./styles/blocks/benefits";
+@use "./styles/blocks/cf7";
+@use "./styles/blocks/cta-block";
+@use "./styles/blocks/cta-form";
+@use "./styles/blocks/gallery-slider";
+@use "./styles/blocks/hero";
+@use "./styles/blocks/hero-slide";
+@use "./styles/blocks/map-block";
+@use "./styles/blocks/photo-grid";
+@use "./styles/blocks/specifications";
+@use "./styles/blocks/product-card";
+@use "./styles/blocks/product-slider";
+@use "./styles/blocks/product-list";
+@use "./styles/blocks/footer";
+@use "./styles/blocks/page";
+@use "./styles/blocks/catalog";
+@use "./styles/blocks/product-page";
+@use "./styles/blocks/product-gallery";

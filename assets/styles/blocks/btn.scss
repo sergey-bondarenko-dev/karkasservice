@@ -1,0 +1,63 @@
+@use '../helpers' as *;
+@use 'bootstrap/scss/bootstrap' as *;
+
+.btn {
+  &-primary {
+    --bs-btn-color: var(--color-black);
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent-darken);
+    --bs-btn-hover-color: var(--color-black);
+    --bs-btn-hover-bg: var(--color-accent-darken);
+    --bs-btn-hover-border-color: var(--color-accent-darken);
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: var(--color-black);
+    --bs-btn-active-bg: var(--color-accent-darken);
+    --bs-btn-active-border-color: var(--color-accent-darken);
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--color-accent);
+    --bs-btn-disabled-border-color: var(--color-accent-darken);
+
+
+    & .wp-element-button {
+      @extend .btn-primary;
+    }
+  }
+
+  &-burger {
+    --bs-btn-color: var(--color-secondary);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--color-secondary);
+    --bs-btn-hover-color: var(--color-black);
+    --bs-btn-hover-bg: var(--color-accent);
+    --bs-btn-hover-border-color: var(--color-accent);
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: var(--color-black);
+    --bs-btn-active-bg: var(--color-accent-darken);
+    --bs-btn-active-border-color: var(--color-accent-darken);
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--color-secondary);
+    --bs-btn-disabled-border-color: var(--color-accent);
+
+    border-width: 2px;
+  }
+
+  & .wp-element-button {
+    @extend .btn;
+  }
+
+  &:has(.wp-element-button) {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+.single_add_to_cart_button,
+.buyButtonOkForm {
+  @extend .btn;
+  @extend .btn-primary;
+}

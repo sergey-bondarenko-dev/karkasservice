@@ -1,0 +1,36 @@
+@use '../../styles/helpers' as *;
+
+.nav-tabs {
+  --bs-nav-tabs-border-width: 1px;
+  --bs-nav-tabs-border-color: var(--color-gray);
+  --bs-nav-tabs-border-radius: 0;
+  --bs-nav-tabs-link-hover-border-color: var(--color-gray);
+  --bs-nav-tabs-link-active-color: var(--color-black);
+  --bs-nav-tabs-link-active-bg: var(--color-alt-2);
+  --bs-nav-tabs-link-active-border-color: var(--color-gray);
+  border-bottom: var(--bs-nav-tabs-border-width) solid var(--bs-nav-tabs-border-color);
+
+  --bs-nav-link-padding-x: 1rem;
+  --bs-nav-link-padding-y: 0.5rem;
+  --bs-nav-link-font-weight: 600;
+  --bs-nav-link-color: var(--color-black);
+  --bs-nav-link-hover-color: var(--color-black);
+  --bs-nav-link-disabled-color: var(--color-black);
+
+  .nav-link {
+    background-color: var(--color-alt);
+
+    &.active {
+      background-color: var(--color-alt-2);
+    }
+
+    @include hover {
+      background-color: var(--color-alt-2);
+    }
+  }
+}
+
+.tab-pane {
+  padding: 1rem;
+  background-color: var(--color-alt-2);
+}

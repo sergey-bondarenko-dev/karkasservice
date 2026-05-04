@@ -1,0 +1,49 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+:root {
+  --color-primary: #0b327d;
+  --color-primary-darken: #082758;
+  --color-accent: #f4b548;
+  --color-accent-darken: #ba8632;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray: #c1c1c1;
+  --color-gray-darken: #c1c1c1;
+  --color-gray-alt: #f4f4f4;
+  --color-secondary: #ffedc8;
+  --color-alt: #e8d0a0;
+  --color-alt-2: #F8F5ED;
+  --color-red: #ce1e0e;
+  --color-red-2: #F24C0D;
+
+  --spacing-sm: .5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  --radius-md: 10px;
+
+  --section-padding-y: 4rem;
+
+  --font-size-sm: .8rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.15rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 3rem;
+
+  --transition-duration: 0.2s;
+  --transition-duration-longer: 0.4s;
+
+  --z-index-navigation: 10;
+
+  --section-margin-y: 4rem;
+}
+
+@include media-breakpoint-down(lg) {
+  :root {
+    --section-padding-y: 2rem;
+    --section-margin-y: 2rem;
+  }
+}

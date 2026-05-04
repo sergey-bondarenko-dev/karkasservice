@@ -1,0 +1,9 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.map-block {
+  &__iframe {
+    iframe {
+      width: 100%;
+    }
+  }
+}

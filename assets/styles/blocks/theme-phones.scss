@@ -1,0 +1,35 @@
+@use '../helpers' as *;
+@use 'bootstrap/scss/bootstrap' as *;
+
+.theme-phones {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  font-size: 1.5rem;
+
+  @include media-breakpoint-down(sm) {
+    font-size: 1.25rem;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    text-decoration: none;
+    white-space: nowrap;
+
+    img {
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+    }
+
+    @include hover {
+      color: var(--color-accent);
+    }
+  }
+}

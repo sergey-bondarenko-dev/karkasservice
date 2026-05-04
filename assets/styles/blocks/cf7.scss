@@ -1,0 +1,93 @@
+@use "bootstrap/scss/bootstrap" as *;
+@use "../helpers" as *;
+
+.modal-content {
+  &:has(.submitting) {
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.3);
+      z-index: 1;
+    }
+  }
+
+  .wpcf7 {
+    position: static;
+
+    form {
+      &.submitting {
+        &::after {
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+.wpcf7 {
+  position: relative;
+
+  form {
+    &.submitting {
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.3);
+        z-index: 1;
+      }
+    }
+
+    .form-buttons {
+      p {
+        display: contents;
+      }
+
+      br {
+        display: none;
+      }
+    }
+
+    .wpcf7-spinner {
+      @include abs-center;
+
+      margin: 0 !important;
+    }
+
+    & .wpcf7-response-output {
+      @extend .alert;
+      @extend .alert-primary;
+      margin: 1rem 0 0 0;
+
+      &:empty {
+        display: none;
+      }
+    }
+  }
+
+  .invalid {
+    .wpcf7-response-output {
+      @extend .alert;
+      @extend .alert-warning;
+    }
+  }
+
+  .sent {
+    .wpcf7-response-output {
+      @extend .alert-success;
+    }
+  }
+
+  .failed {
+    .wpcf7-response-output {
+      @extend .alert-danger;
+    }
+  }
+}
+
+.theme-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

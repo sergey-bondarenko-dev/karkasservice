@@ -1,0 +1,31 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.section {
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: var(--color-alt);
+    padding-block: 1rem;
+
+    svg {
+      @include media-breakpoint-down(sm) {
+        display: none;
+      }
+    }
+  }
+
+  &-title {
+    margin: 0;
+    text-align: center;
+    width: fit-content;
+  }
+
+  &-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-block: 1rem;
+  }
+}

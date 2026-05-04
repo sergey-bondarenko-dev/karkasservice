@@ -1,0 +1,58 @@
+@use "bootstrap/scss/bootstrap" as *;
+@use "../helpers" as *;
+
+.cta-block {
+  //noinspection CssUnknownTarget
+  background: url("../assets/images/back-form.webp") center;
+  padding-block: var(--section-margin-y);
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+    align-items: center;
+
+    @include media-breakpoint-down(lg) {
+      grid-template-columns: 1fr;
+      justify-items: center;
+    }
+  }
+
+  &__body {
+    background-image: none !important;
+    background-color: rgba(0, 0, 0, .4);
+    border-radius: .5rem;
+    padding-block: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 0 3px 2px rgba(0, 0, 0, .67);
+    text-transform: uppercase;
+    color: var(--color-white);
+    font-weight: 700;
+    font-family: Rubik-Regular, sans-serif;
+    line-height: 1.2;
+
+
+    strong {
+      color: var(--color-red);
+    }
+  }
+
+  &__form {
+    //noinspection CssUnknownTarget
+    background-color: var(--color-white);
+    border-radius: 0.5rem;
+    box-shadow: var(--shadow);
+    padding: 1rem;
+    background-size: contain;
+    max-width: 350px;
+    position: relative;
+
+    &-title {
+      text-align: center;
+    }
+  }
+}

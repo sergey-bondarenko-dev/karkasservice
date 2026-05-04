@@ -1,0 +1,68 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.specifications {
+  margin-block: $spacer * 2;
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: $body-bg;
+    border: 1px solid $table-border-color;
+    border-radius: $border-radius-lg;
+    overflow: hidden;
+  }
+
+  &__row {
+    border-bottom: 1px solid $table-border-color;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:nth-child(even) {
+      background-color: $table-striped-bg;
+    }
+  }
+
+  &__label,
+  &__value {
+    padding: $table-cell-padding-y $table-cell-padding-x;
+    vertical-align: top;
+  }
+
+  &__label {
+    width: 35%;
+    font-weight: $font-weight-medium;
+    color: $gray-700;
+    background-color: rgba($gray-100, 0.5);
+  }
+
+  &__value {
+    color: $body-color;
+  }
+
+  @include media-breakpoint-down(sm) {
+    &__table,
+    tbody,
+    tr,
+    td {
+      display: block;
+      width: 100%;
+    }
+
+    &__row {
+      background-color: $body-bg;
+    }
+
+    &__label {
+      width: 100%;
+      font-weight: $font-weight-semibold;
+      background: none;
+      border-bottom: 1px solid $table-border-color;
+    }
+
+    &__value {
+      padding-top: 0.5rem;
+    }
+  }
+}

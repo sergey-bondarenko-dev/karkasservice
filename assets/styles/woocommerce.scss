@@ -1,0 +1,107 @@
+.woocommerce table.shop_attributes {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+}
+
+.woocommerce table.shop_attributes {
+  border: 0;
+  border-top: 1px dotted rgba(0, 0, 0, .1);
+  width: 100%;
+}
+
+.woocommerce table.shop_attributes th {
+  width: 150px;
+  font-weight: 700;
+  padding: 8px;
+  border-top: 0;
+  border-bottom: 1px dotted rgba(0, 0, 0, .1);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.woocommerce table.shop_attributes td {
+  font-style: italic;
+  padding: 0;
+  border-top: 0;
+  border-bottom: 1px dotted rgba(0, 0, 0, .1);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.woocommerce table.shop_attributes td p {
+  font-style: normal !important;
+}
+
+.woocommerce table.shop_attributes td p {
+  margin: 0;
+  padding: 8px 0;
+}
+
+.woocommerce nav.woocommerce-pagination {
+  text-align: center;
+}
+
+.woocommerce nav.woocommerce-pagination ul {
+  display: inline-block;
+  white-space: nowrap;
+  padding: 0;
+  clear: both;
+  border: 1px solid #cfc8d8;
+  border-right: 0;
+  margin: 1px;
+}
+
+.woocommerce nav.woocommerce-pagination ul li {
+  border-right: 1px solid #cfc8d8;
+  padding: 0;
+  margin: 0;
+  float: left;
+  display: inline;
+  overflow: hidden;
+}
+
+.woocommerce .woocommerce-pagination ul.page-numbers li, .woocommerce-page .woocommerce-pagination ul.page-numbers li {
+  display: inline-block;
+}
+
+.page-numbers .current {
+  background: #9f5f3d !important;
+  color: #fff !important;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a, .woocommerce nav.woocommerce-pagination ul li span {
+  margin: 0;
+  text-decoration: none;
+  line-height: 1;
+  font-size: 1em;
+  font-weight: 400;
+  padding: .5em;
+  min-width: 1em;
+  display: block;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a, .woocommerce nav.woocommerce-pagination ul li span {
+  padding: 1em !important;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a, .woocommerce nav.woocommerce-pagination ul li span {
+  padding: 1em !important;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a, .woocommerce nav.woocommerce-pagination ul li span {
+  margin: 0;
+  text-decoration: none;
+  line-height: 1;
+  font-size: 1em;
+  font-weight: 400;
+  padding: .5em;
+  min-width: 1em;
+  display: block;
+}
+
+.price-byn {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-red-2);
+}

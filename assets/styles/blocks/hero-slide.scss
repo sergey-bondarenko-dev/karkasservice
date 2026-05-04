@@ -1,0 +1,63 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.hero-slide {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--spacing-md);
+  padding-block: 8rem 9rem;
+  padding-inline: var(--swiper-navigation-size);
+  align-items: start;
+  color: var(--color-white);
+
+  @include media-breakpoint-down(lg) {
+    padding-block: 3rem 4rem;
+    padding-inline: calc(var(--bs-gutter-x) * 0.5);
+  }
+
+  &__title {
+    font-weight: 400;
+    margin: 0;
+
+    @include media-breakpoint-up(lg) {
+      max-width: 50%;
+    }
+  }
+
+  &__description {
+    font-weight: 400;
+    font-size: var(--font-size-2xl);
+
+    @include media-breakpoint-down(lg) {
+      font-size: var(--font-size-xl);
+    }
+  }
+
+  &__link {
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    min-width: 200px;
+  }
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

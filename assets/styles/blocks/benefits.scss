@@ -1,0 +1,81 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.benefits {
+  &__inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+
+    @include media-breakpoint-down(lg) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--spacing-md);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: right;
+
+    @include media-breakpoint-down(lg) {
+      order: 1;
+      text-align: left;
+      max-width: 576px;
+      margin: 0 auto;
+    }
+
+    &--right {
+      text-align: left;
+
+      @include media-breakpoint-down(lg) {
+        order: 2;
+      }
+
+      .benefits__item {
+        flex-direction: row;
+      }
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: var(--spacing-md);
+
+    @include media-breakpoint-down(lg) {
+      flex-direction: row;
+    }
+
+    &-icon {
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 80px;
+      height: 80px;
+      flex: 0 0 80px;
+      background-color: var(--color-accent);
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    text-align: center;
+  }
+
+  &__subtitle {
+    text-transform: uppercase;
+  }
+
+  &__link {
+    align-self: center;
+    min-width: 200px;
+  }
+}

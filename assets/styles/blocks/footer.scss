@@ -1,0 +1,14 @@
+@use '../helpers' as *;
+@use 'bootstrap/scss/bootstrap' as *;
+
+.footer {
+  //noinspection CssUnknownTarget
+  background: url("../assets/images/footer.webp") center no-repeat;
+  color: var(--color-alt);
+  padding: 30px 0;
+  background-size: cover;
+
+  .copyright {
+    padding-top: 2rem;
+  }
+}

@@ -1,0 +1,55 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.gallery-slider {
+  & &__swiper {
+    padding-bottom: 2rem;
+  }
+
+  & &__slide {
+    width: auto;
+
+    a {
+      display: inline-block;
+    }
+
+    &--cover {
+      height: auto;
+
+      a {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &--contain {
+      height: auto;
+
+      a {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+
+  .swiper-wrapper {
+    align-items: center;
+
+    &:has(:is(.gallery-slider__slide--cover, .gallery-slider__slide--contain)) {
+      align-items: stretch;
+    }
+  }
+}

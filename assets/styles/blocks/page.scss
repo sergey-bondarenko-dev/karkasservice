@@ -1,0 +1,13 @@
+@use "bootstrap/scss/bootstrap" as *;
+@use "../helpers" as *;
+
+.page {
+  &__header,
+  &__footer {
+    padding-block: Var(--spacing-md);
+  }
+
+  &__body {
+    padding-block: var(--spacing-md);
+  }
+}

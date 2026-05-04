@@ -1,0 +1,8 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+.faq-accordion {
+  .accordion-button {
+    font-size: var(--font-size-lg);
+    font-weight: 500;
+  }
+}

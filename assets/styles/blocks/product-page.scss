@@ -1,0 +1,72 @@
+@use "bootstrap/scss/bootstrap" as *;
+@use "../helpers" as *;
+
+.product-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-padding-y);
+
+  &__body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+
+    @include media-breakpoint-down(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__images {
+    min-width: 0;
+
+    @include media-breakpoint-down(md) {
+      & + hr {
+        display: none;
+      }
+    }
+  }
+
+  &__right {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    min-width: 0;
+
+    @include media-breakpoint-down(md) {
+      display: contents;
+    }
+  }
+
+  &__summary {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+
+    @include media-breakpoint-down(md) {
+      display: contents;
+    }
+
+  }
+
+  &__title {
+    font-weight: 400;
+    margin: 0;
+  }
+
+  &__price {
+    width: 100%;
+    margin: 0;
+  }
+
+  &__call {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    justify-content: space-between;
+    font-weight: 500;
+    font-size: var(--font-size-lg);
+  }
+
+  &__extra-description {
+  }
+}

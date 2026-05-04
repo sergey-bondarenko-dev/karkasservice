@@ -1,0 +1,38 @@
+@use '../helpers' as *;
+@use 'bootstrap/scss/bootstrap' as *;
+
+.header {
+  background-color: rgba(0, 0, 0, .8);
+  padding-block: 1rem;
+  color: var(--color-white);
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__title {
+    text-align: center;
+    max-width: 600px;
+
+    @include media-breakpoint-down(xl) {
+      max-width: 450px;
+    }
+
+    &, * {
+      margin: 0;
+    }
+  }
+
+  &__phones {
+    flex-grow: 1;
+    width: 100%;
+    align-items: flex-end;
+
+    .btn {
+      width: auto;
+    }
+  }
+}
